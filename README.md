@@ -4,7 +4,8 @@
 
 A FastAPI web app that fetches audience reviews for any movie from TMDb and classifies each one using a RoBERTa transformer served via the Hugging Face Inference API, then surfaces a clean visual breakdown alongside the movie's details.
 
-<img width="1897" height="910" alt="image" src="https://github.com/user-attachments/assets/634b9f84-6f14-4c9a-ae96-a3af81877f99" />
+<img width="1392" height="722" alt="image" src="https://github.com/user-attachments/assets/04808955-7f71-494e-b91e-da4210d9c9cc" />
+
 
 ## ✨ Features
 
